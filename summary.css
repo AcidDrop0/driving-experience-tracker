@@ -1,0 +1,210 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    display: block;
+    padding: 20px;
+    background-color: #f5f2e8;
+    color: black;
+    min-height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+body, header {
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 15px;
+    background-color: #3b5998;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2em;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+}
+
+main {
+    width: 100%;
+    max-width: 1400px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+}
+
+.table-container {
+    overflow-x: auto;
+    background-color: #f5f2e8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    table-layout: auto;
+}
+
+table,
+th,
+td {
+    border: 1px solid #8b7765;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+th {
+    background-color: #6b8e23; 
+    color: white; 
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #e8e4da;
+}
+
+tbody tr:hover {
+    background-color: #dcd8c4;
+    color: #6b8e23;
+}
+
+.totalDistanceSection {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #8b7765;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+section {
+    display: block; 
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: auto; 
+}
+
+.chart-container-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+}
+
+.chart-container {
+    flex: 1 1 45%;
+    min-width: 300px;
+    max-width: 45%;
+    height: 300px; 
+    box-sizing: border-box;
+}
+
+#weatherChart, #roadChart, #trafficChart, #speedChart {
+    margin-left: auto;
+}
+
+.grid-container section table {
+    width: 100%;
+    margin: 20px 0;
+}
+
+
+#drivingFormLinkDiv {
+    text-align: center;
+    margin-top: 20px;
+    background-color: transparent;
+}
+
+
+#drivingFormLink {
+    font-size: 1.2rem;
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #0056b3;
+    border-radius: 5px;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#drivingFormLink:hover {
+    background-color: #0056b3;
+    color: white;
+    border-color: transparent;
+}
+
+
+@media screen and (max-width: 1150px) {
+    .chart-container-wrapper {
+        flex-direction: column; 
+        align-items: center; 
+    }
+
+    .chart-container {
+        flex: 1 1 100%; 
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+footer {
+    padding: 15px;
+    margin: 30px auto 20px;
+    border-top: 1px solid #ccc;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    color: black;
+}
+
+footer p, footer h3, footer address {
+    margin: 5px 0;
+}
+
+footer a {
+    color: #6b8e23; 
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

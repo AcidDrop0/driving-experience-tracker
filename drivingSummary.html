@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving Experience Summary</title>
+    <link rel="stylesheet" href="summary.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.1.2/dist/chart.umd.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Driving Experience Table & Charts</h1>
+    </header>
+    <br>
+    <main>
+        <section id="drivingExperienceTable">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Date</th>
+                            <th>Start Time</th>
+                            <th>End Time</th>
+                            <th>Distance</th>
+                            <th>Weather</th>
+                            <th>Road Condition</th>
+                            <th>Traffic Condition</th>
+                            <th>Speed Limit</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <br>
+        <hr>
+        <div class="grid-container">
+            <section class="weatherStatsSection">
+                <h2>Weather Condition Statistics</h2>
+                <table id="weatherStatsTable">
+                    <thead>
+                        <tr>
+                            <th>Sunny</th>
+                            <th>Cloudy</th>
+                            <th>Windy</th>
+                            <th>Rainy</th>
+                            <th>Snowy</th>
+                            <th>Cold</th>
+                            <th>Stormy</th>
+                            <th>Foggy</th>
+                            <th>Misty</th>
+                            <th>Cool</th>
+                            <th>Chilly</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+    
+                <div class="chart-container-wrapper">
+                    <div class="chart-container">
+                        <canvas id="weatherBarChart" width="600px"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="weatherChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <section class="roadStatsSection">
+                <h2>Road Condition Statistics</h2>
+                <table id="roadStatsTable">
+                    <thead>
+                        <tr>
+                            <th>Dry Road</th>
+                            <th>Wet Road</th>
+                            <th>Muddy Road</th>
+                            <th>Dirt Road</th>
+                            <th>Icy road</th>
+                            <th>Snow-covered Road</th>
+                            <th>Sand-covered Road</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+                <div class="chart-container-wrapper">
+                    <div class="chart-container">
+                        <canvas id="roadBarChart" width="600px"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="roadChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <section class="trafficStatsSection">
+                <h2>Traffic Statistics</h2>
+                <table id="trafficStatsTable">
+                    <thead>
+                        <tr>
+                            <th>Free-flow</th>
+                            <th>Light</th>
+                            <th>Moderate</th>
+                            <th>Heavy</th>
+                            <th>Stop-and-go</th>
+                            <th>Rush Hour</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+                <div class="chart-container-wrapper">
+                    <div class="chart-container">
+                        <canvas id="trafficBarChart" width="600px"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="trafficChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <section>
+                <h2>Speed Limit Statistics</h2>
+                <table id="speedStatsTable">
+                    <thead>
+                        <tr>
+                            <th>20 km/h</th>
+                            <th>40 km/h</th>
+                            <th>60 km/h</th>
+                            <th>80 km/h</th>
+                            <th>100 km/h</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+                <div class="chart-container-wrapper">
+                    <div class="chart-container">
+                        <canvas id="speedBarChart" width="600px"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="speedChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <hr>
+        <br>
+        <section class="totalDistanceSection">
+            <p id="totalDistance">Total Distance Traveled: 0 km</p>
+        </section>
+    </main>
+    <br>
+    <div id="drivingFormLinkDiv">
+        <a id="drivingFormLink" href="http://t-mardiyev.alwaysdata.net/HomeWorkProject/drivingForm.html">Go to Driving Form</a>
+    </div>
+    <footer>
+        <p>© 2024 Toghrul Mardiyev. All rights reserved.</p>
+        <h3>Contact Information:</h3>
+        <address>
+            <p>Email: t.mardiyev@ufaz.az</p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/toghrul-mardiyev-b6a2112b4/" target="_blank">Toghrul Mardiyev</a></p>
+        </address>
+    </footer>
+
+    <script src="summary.js"></script>
+</body>
+</html>

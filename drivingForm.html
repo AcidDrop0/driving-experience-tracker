@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving Experience Form</title>
+    <link rel="stylesheet" href="drivingForm.css">
+</head>
+<body>
+    <header>
+        <link rel="shortcut icon" href="#">
+        <h1>Driving Experience Record</h1>
+    </header>
+    <main>
+        <form id="drivingExperienceForm">
+            <h2 class="form-title">Enter your Driving Experience Information</h2>
+
+            <label for="date">Date of your Driving Experience:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="startTime">Start Time:</label> <small>(Format: hh:mm AM/PM)</small>
+            <input type="time" id="startTime" name="start_time" required>
+
+            <label for="endTime">End Time:</label> <small>(Format: hh:mm AM/PM)</small>
+            <input type="time" id="endTime" name="end_time" required>
+            
+            <label for="distance">Distance (in km):</label>
+            <input type="number" id="distance" name="distance" min="0" step="0.1" required>
+
+
+            <label for="idWeatherType" class="sectionTitle">Weather Condition:</label>
+            <select id="idWeatherType" name="weatherType" required>
+                <option value="" disabled selected>-- Choose --</option>
+            </select>
+
+            <span class="sectionTitle">Road Condition:</span>
+            <select id="idRoadCond" name="RoadCondition" required>
+                <option value="" disabled selected>-- Choose --</option>
+            </select>
+
+            <span class="sectionTitle">State of Traffic:</span>
+            <select id="idTraffic" name="traffic" required>
+                <option value="" disabled selected>-- Choose --</option>
+            </select>
+
+            <span class="sectionTitle">Approximate Speed Limit (km/h):</span>
+            <select id="idSpeedLimit" name="speed_limit_in_km" required>
+                <option value="" disabled selected>-- Choose --</option>
+            </select>
+            <br>
+            <button type="button" onclick="saveExperience()">Save</button>
+
+        </form>
+    </main>
+    <section id="totalDistance" class="total-distance-box">Total Distance Driven: 0 km</section>
+    <section>
+        <a href="drivingSummary.html" class="summary-link">View Driving Experience Summary</a>
+    </section>
+
+    <footer>
+        <p>© 2024 Toghrul Mardiyev. All rights reserved.</p>
+        <h3>Contact Information:</h3>
+        <address>
+            <p>Email: t.mardiyev@ufaz.az</p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/toghrul-mardiyev-b6a2112b4/" target="_blank">Toghrul Mardiyev</a></p>
+        </address>
+    </footer>
+    <script src="drivingForm.js"></script>
+</body>
+</html>
